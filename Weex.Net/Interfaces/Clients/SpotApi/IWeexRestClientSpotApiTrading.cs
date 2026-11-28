@@ -122,18 +122,18 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get user trade history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/TransactionDetails" /><br />
+        /// <a href="https://www.weex.com/api-doc/products/spot/orderApi/TransactionDetails" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/myTrades<br />
         /// </para>
         /// </summary>
-        /// <param name="symbol">["<c>symbol</c>"] The symbol, for example `ETHUSDT`</param>
+        /// <param name="symbol">["<c>symbol</c>"] The symbol, for example `ETHUSDT`; omit to query all spot pairs</param>
         /// <param name="orderId">["<c>orderId</c>"] Filter by order id</param>
-        /// <param name="startTime">["<c>startTime</c>"] Filter by start time</param>
-        /// <param name="endTime">["<c>endTime</c>"] Filter by end time</param>
-        /// <param name="limit">["<c>limit</c>"] Max number of results</param>
+        /// <param name="startTime">["<c>startTime</c>"] Filter by start time; only the last year is available</param>
+        /// <param name="endTime">["<c>endTime</c>"] Filter by end time; must be at least startTime and at most 90 days later</param>
+        /// <param name="limit">["<c>limit</c>"] Max number of results, default 100, maximum 200</param>
         /// <param name="ct">Cancellation token</param>
-        Task<HttpResult<WeexUserTrade[]>> GetUserTradesAsync(string symbol, long? orderId = null, DateTime? startTime = null, DateTime? endTime = null, int? limit = null, CancellationToken ct = default);
+        Task<HttpResult<WeexUserTrade[]>> GetUserTradesAsync(string? symbol = null, long? orderId = null, DateTime? startTime = null, DateTime? endTime = null, int? limit = null, CancellationToken ct = default);
 
     }
 }

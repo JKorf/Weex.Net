@@ -9,7 +9,9 @@ true
     "price": "68950.00",
     "qty": "0.01",
     "quoteQty": "689.50",
-    "commission": "0.138",
+    "commission": "0.000002",
+    "commissionAsset": "BTC",
+    "isMaker": false,
     "time": 1764506000456,
     "isBuyer": true
   }

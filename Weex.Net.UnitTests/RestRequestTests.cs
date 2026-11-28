@@ -63,6 +63,7 @@ namespace Weex.Net.UnitTests
             await tester.ValidateAsync(client => client.SpotApi.Trading.GetOpenOrdersAsync(), "GetOpenOrders");
             await tester.ValidateAsync(client => client.SpotApi.Trading.GetOrderHistoryAsync("123"), "GetOrderHistory");
             await tester.ValidateAsync(client => client.SpotApi.Trading.GetUserTradesAsync("123"), "GetUserTrades");
+            await tester.ValidateAsync(client => client.SpotApi.Trading.GetUserTradesAsync(), "GetUserTrades");
         }
 
         [Test]
