@@ -41,7 +41,8 @@ namespace Weex.Net.Clients.SpotApi
                 SubscribeTickerOptions,
                 SubscribeTradeOptions,
                 SubscribeUserTradeOptions,
-                SubscribeSpotOrderOptions
+                SubscribeSpotOrderOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

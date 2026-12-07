@@ -24,7 +24,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get asset and symbol info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetContractInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-exchange-information" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/exchangeInfo<br />
         /// </para>
@@ -37,7 +37,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get order book snapshot
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetDepthData" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-order-book-depth" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/depth<br />
         /// </para>
@@ -51,7 +51,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get 24h ticker price statistics
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetTicker24h" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-24hr-ticker-statistics" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/ticker/24hr<br />
         /// </para>
@@ -64,7 +64,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get best price/quantity on the order book for a symbol or symbols.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetBookTicker" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-best-bid-ask" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/ticker/bookTicker<br />
         /// </para>
@@ -77,7 +77,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get recent trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetRecentTrades" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-recent-trades" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/trades<br />
         /// </para>
@@ -91,7 +91,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get klines/candles for a symbol.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetKlines" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-kline-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/klines<br />
         /// </para>
@@ -106,7 +106,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get index price klines/candles for a symbol.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetIndexPriceKlines" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-index-price-klines" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/indexPriceKlines<br />
         /// </para>
@@ -121,7 +121,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get mark price klines/candles for a symbol.
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetMarkPriceKlines" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-mark-price-klines" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/markPriceKlines<br />
         /// </para>
@@ -136,7 +136,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get kline history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetHistoryKlines" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-historical-klines" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/historyKlines<br />
         /// </para>
@@ -154,7 +154,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get index/mark price for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetSymbolPrice" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-symbol-price" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/symbolPrice<br />
         /// </para>
@@ -168,7 +168,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get open interest for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetOpenInterest" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-open-interest" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/openInterest<br />
         /// </para>
@@ -181,7 +181,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get current funding rate info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetCurrentFundingRate" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-current-funding-rate" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/premiumIndex<br />
         /// </para>
@@ -194,7 +194,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get funding history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetFundingRateHistory" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-funding-rate-history" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/fundingRate<br />
         /// </para>
@@ -210,7 +210,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// 
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Market_API/GetApiTradingSymbols" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/market-api#get-api-trading-symbols" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/market/apiTradingSymbols<br />
         /// </para>

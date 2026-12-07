@@ -26,7 +26,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get list of support assets and network info
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/ConfigAPI/CurrencyInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/configapi#get-coin-information" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/coins<br />
         /// </para>
@@ -38,7 +38,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get exchange information
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/ConfigAPI/GetProductInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/configapi#exchange-information" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/exchangeInfo<br />
         /// </para>
@@ -52,7 +52,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get last price for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetTickerInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-latest-price" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/ticker/price<br />
         /// </para>
@@ -65,7 +65,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get 24hr price change statistics for symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetAllTickerInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-24h-ticker-statistics" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/ticker/24hr<br />
         /// </para>
@@ -78,7 +78,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get recent trades for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetTradeData" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-recent-trades" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/trades<br />
         /// </para>
@@ -92,7 +92,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get kline/candlestick data for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetKLineData" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-kline-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/klines<br />
         /// </para>
@@ -106,7 +106,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get order book snapshot
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetDepthData" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-order-book-depth" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/depth<br />
         /// </para>
@@ -120,7 +120,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get book ticker (best bid/ask)
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/MarketDataAPI/GetBookTicker" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/marketdataapi#get-best-bid-ask" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/market/ticker/bookTicker<br />
         /// </para>

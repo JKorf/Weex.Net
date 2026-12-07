@@ -18,7 +18,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/PlaceOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#place-order-trade" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/order<br />
         /// </para>
@@ -37,7 +37,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Cancel an active order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/CancelOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#cancel-order-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /api/v3/order<br />
         /// </para>
@@ -51,7 +51,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Cancel all active orders for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/Cancel-Symbol-Orders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#cancel-all-orders-by-symbol-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /api/v3/openOrders<br />
         /// </para>
@@ -64,7 +64,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Cancel multiple orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/BulkCancel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#batch-cancel-orders-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /api/v3/order/batch<br />
         /// </para>
@@ -78,7 +78,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get an order by id
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/OrderDetails" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#get-order-details-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/order<br />
         /// </para>
@@ -92,7 +92,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/UnfinishedOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#get-current-open-orders-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/openOrders<br />
         /// </para>
@@ -105,7 +105,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get order history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/HistoryOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#get-all-orders-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/allOrders<br />
         /// </para>
@@ -122,7 +122,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get user trade history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/orderApi/TransactionDetails" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/orderapi#get-trade-history-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/myTrades<br />
         /// </para>

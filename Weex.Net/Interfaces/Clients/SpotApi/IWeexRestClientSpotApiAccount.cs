@@ -18,7 +18,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get supported trading symbols
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/ConfigAPI/GetAllProductInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/configapi#get-spot-api-trading-symbols" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/apiTradingSymbols<br />
         /// </para>
@@ -30,7 +30,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get account info and balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/AccountAPI/GetAccountBalance" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/accountapi#get-account-information-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account<br />
         /// </para>
@@ -42,9 +42,9 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get account bill history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/AccountAPI/GetBillRecords" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/accountapi#get-spot-account-bills-user-data" /><br />
         /// Endpoint:<br />
-        /// GET /api/v3/account/bills<br />
+        /// POST /api/v3/account/bills<br />
         /// </para>
         /// </summary>
         /// <param name="assetId">["<c>coinId</c>"] Filter by asset id</param>
@@ -59,7 +59,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get account funding bills
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/AccountAPI/GetFundBillRecords" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/accountapi#get-funding-account-bills-user-data" /><br />
         /// Endpoint:<br />
         /// POST /api/v3/account/fundingBills<br />
         /// </para>
@@ -77,7 +77,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Get transfer history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/AccountAPI/TransferRecords" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/rest-api/accountapi#get-transfer-records-user-data" /><br />
         /// Endpoint:<br />
         /// GET /api/v3/account/transferRecords<br />
         /// </para>

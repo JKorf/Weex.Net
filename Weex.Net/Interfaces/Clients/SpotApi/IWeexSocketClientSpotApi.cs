@@ -20,7 +20,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#market-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: ticker)
         /// </para>
@@ -35,7 +35,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#market-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: ticker)
         /// </para>
@@ -50,7 +50,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to best book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/BookTicker-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#book-ticker-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: bookTicker)
         /// </para>
@@ -65,7 +65,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to best book ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/BookTicker-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#book-ticker-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: bookTicker)
         /// </para>
@@ -80,7 +80,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to order book updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#depth-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: depth{depth})
         /// </para>
@@ -96,7 +96,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to order book updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#depth-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: depth{depth})
         /// </para>
@@ -112,7 +112,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#candlestick-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: kline_{interval}_LAST_PRICE)
         /// </para>
@@ -128,7 +128,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#candlestick-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: kline_{interval}_LAST_PRICE)
         /// </para>
@@ -144,7 +144,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#public-trade-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: trade)
         /// </para>
@@ -159,7 +159,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/public#public-trade-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: trade)
         /// </para>
@@ -174,7 +174,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to user account updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/private/Account-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/private#account-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: account)
         /// </para>
@@ -188,7 +188,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to user order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/private/Order-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/private#order-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: orders)
         /// </para>
@@ -202,7 +202,7 @@ namespace Weex.Net.Interfaces.Clients.SpotApi
         /// Subscribe to user trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/spot/Websocket/private/Fill-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-spot/api/ws-streams/private#fill-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: fill)
         /// </para>

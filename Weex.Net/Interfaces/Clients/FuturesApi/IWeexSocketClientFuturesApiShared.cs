@@ -28,7 +28,8 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         ISubscribeTradesSocket,
         ISubscribeUserTradesSocket,
         ISubscribeFuturesOrdersSocket,
-        ISubscribePositionsSocket
+        ISubscribePositionsSocket,
+        ISubscribeIncrementalOrderBookSocket
     {
     }
 }

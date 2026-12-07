@@ -17,7 +17,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get account balances
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetAccountBalance" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-account-balance-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/balance<br />
         /// </para>
@@ -29,7 +29,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get trading fees for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetCommissionRate" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-commission-rate-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/commissionRate<br />
         /// </para>
@@ -42,7 +42,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get account configuration
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetAccountConfig" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-account-configuration-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/accountConfig<br />
         /// </para>
@@ -54,7 +54,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get symbol configuration
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetSymbolConfig" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-symbol-configuration-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/symbolConfig<br />
         /// </para>
@@ -67,7 +67,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get account income bills
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetContractBills" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-account-income-user-data" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/account/income<br />
         /// </para>
@@ -87,7 +87,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Set margin mode
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/ChangeMarginModeTRADE" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#change-margin-mode-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/account/marginType<br />
         /// </para>
@@ -102,7 +102,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Set leverage configuration
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/UpdateLeverageTRADE" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#update-leverage-settings-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/account/leverage<br />
         /// </para>
@@ -119,7 +119,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Adjust isolated margin for a position
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/AdjustPositionMarginTRADE" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#adjust-isolated-margin-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/account/positionMargin<br />
         /// </para>
@@ -134,7 +134,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Set auto append margin setting for a position
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/ModifyAutoAppendMarginTRADE" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#modify-auto-append-margin-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/account/modifyAutoAppendMargin<br />
         /// </para>

@@ -18,7 +18,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get positions
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetAllPositions" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-all-positions-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/position/allPosition<br />
         /// </para>
@@ -30,7 +30,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get positions for a symbol
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Account_API/GetSinglePosition" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/account-api#get-single-position-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/account/position/singlePosition<br />
         /// </para>
@@ -43,7 +43,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Place a new order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/PlaceOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#place-order-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/order<br />
         /// </para>
@@ -82,7 +82,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Cancel order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/CancelOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#place-order-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/order<br />
         /// </para>
@@ -96,7 +96,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Cancel all active orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/CancelAllOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#cancel-all-open-orders-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /capi/v3/allOpenOrders<br />
         /// </para>
@@ -109,7 +109,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Cancel multiple orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/CancelOrdersBatch" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#cancel-orders-batch-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /capi/v3/batchOrders<br />
         /// </para>
@@ -123,7 +123,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Close all positions
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/ClosePositions" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#close-positions-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/closePositions<br />
         /// </para>
@@ -136,7 +136,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get order info by id
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetSingleOrderInfo" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-order-info-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/order<br />
         /// </para>
@@ -149,9 +149,9 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetCurrentOrderStatus" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-current-orders-user-data" /><br />
         /// Endpoint:<br />
-        /// GET /capi/v3/order/openOrders<br />
+        /// GET /capi/v3/openOrders<br />
         /// </para>
         /// </summary>
         /// <param name="symbol">["<c>symbol</c>"] Filter by symbol, for example `ETHUSDT`</param>
@@ -167,7 +167,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get order history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetOrderHistory" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-order-history-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/order/history<br />
         /// </para>
@@ -184,7 +184,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get user trades
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetTradeDetails" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-trade-details-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/userTrades<br />
         /// </para>
@@ -201,7 +201,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Place a new conditional order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/PlacePendingOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#place-conditional-order-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/algoOrder<br />
         /// </para>
@@ -240,7 +240,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Cancel an open conditional order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/CancelPendingOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#cancel-conditional-order-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /capi/v3/algoOrder<br />
         /// </para>
@@ -253,7 +253,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Cancel all open orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/CancelAllPendingOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#cancel-all-conditional-orders-trade" /><br />
         /// Endpoint:<br />
         /// DELETE /capi/v3/algoOpenOrders<br />
         /// </para>
@@ -266,7 +266,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get open conditional orders
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetCurrentPendingOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-current-conditional-orders-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/openAlgoOrders<br />
         /// </para>
@@ -283,7 +283,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Get conditional order history
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/GetHistoricalPendingOrders" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#get-conditional-order-history-user-data" /><br />
         /// Endpoint:<br />
         /// GET /capi/v3/allAlgoOrders<br />
         /// </para>
@@ -299,7 +299,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Place a new take profit/stop loss order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/PlaceTpSlOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#place-tp-sl-conditional-orders-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/placeTpSlOrder<br />
         /// </para>
@@ -319,7 +319,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Edit an existing take profit/stop loss order
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Transaction_API/ModifyTpSlOrder" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/rest-api/transaction-api#modify-tp-sl-conditional-order-trade" /><br />
         /// Endpoint:<br />
         /// POST /capi/v3/modifyTpSlOrder<br />
         /// </para>

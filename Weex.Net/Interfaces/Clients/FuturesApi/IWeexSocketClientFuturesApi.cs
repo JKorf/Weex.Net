@@ -19,7 +19,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#market-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: ticker)
         /// </para>
@@ -34,7 +34,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to price ticker updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Tickers-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#market-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: ticker)
         /// </para>
@@ -49,7 +49,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#candlestick-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: kline_{interval}_LAST_PRICE)
         /// </para>
@@ -65,7 +65,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to kline/candlestick updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Candlesticks-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#candlestick-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: kline_{interval}_LAST_PRICE)
         /// </para>
@@ -81,7 +81,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to order book updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#depth-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: depth{depth})
         /// </para>
@@ -97,7 +97,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to order book updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Depth-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#depth-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: depth{depth})
         /// </para>
@@ -113,7 +113,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#public-trade-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: trade)
         /// </para>
@@ -128,7 +128,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/public/Trades-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/public#public-trade-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/public (topic: trade)
         /// </para>
@@ -143,7 +143,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to user account updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/private/Account-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/private#account-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: account)
         /// </para>
@@ -157,7 +157,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to user position updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/private/Positions-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/private#position-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: positions)
         /// </para>
@@ -171,7 +171,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to user order updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/private/Order-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/private#order-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: orders)
         /// </para>
@@ -185,7 +185,7 @@ namespace Weex.Net.Interfaces.Clients.FuturesApi
         /// Subscribe to user trade updates
         /// <para>
         /// Docs:<br />
-        /// <a href="https://www.weex.com/api-doc/contract/Websocket/private/Fill-Channel" /><br />
+        /// <a href="https://www.weex.com/api-doc/catalog/core-trading-futures/api/ws-streams/private#fill-channel" /><br />
         /// Endpoint:<br />
         /// /v3/ws/private (topic: fill)
         /// </para>
