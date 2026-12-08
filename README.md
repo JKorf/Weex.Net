@@ -219,6 +219,13 @@ Make a one time donation in a crypto currency of your choice. If you prefer to d
 Alternatively, sponsor me on Github using [Github Sponsors](https://github.com/sponsors/JKorf). 
 
 ## Release notes
+* Version 2.10.0 - 08 Dec 2026
+    * Updated CryptoExchange.Net to v13.6.0
+    * Added WeexClientOrderBookFactory and IClientOrderBookFactory DI service
+    * Added Shared API SubscribeIncrementalOrderBookOptions implementations
+    * Updated default Shared API order book limits to the max available limit
+    * Updated xml documentation references
+
 * Version 2.9.0 - 27 Nov 2026
     * Updated CryptoExchange.Net to v13.4.0
 
