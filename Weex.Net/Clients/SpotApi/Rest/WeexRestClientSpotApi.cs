@@ -22,7 +22,7 @@ namespace Weex.Net.Clients.SpotApi
     internal partial class WeexRestClientSpotApi : RestApiClient<WeexEnvironment, WeexAuthenticationProvider, WeexCredentials>, IWeexRestClientSpotApi
     {
         #region fields 
-        private readonly WeexRestClientSpotSharedApi _sharedApi;
+        private readonly Lazy<WeexRestClientSpotSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => WeexErrors.RestErrors;
 
@@ -50,7 +50,7 @@ namespace Weex.Net.Clients.SpotApi
             ExchangeData = new WeexRestClientSpotApiExchangeData(_logger, this);
             Trading = new WeexRestClientSpotApiTrading(_logger, this);
 
-            _sharedApi = new WeexRestClientSpotSharedApi(this);
+            _sharedApi = new(() => new WeexRestClientSpotSharedApi(this));
 
             StandardRequestHeaders = new Dictionary<string, string>
             {
@@ -93,8 +93,8 @@ namespace Weex.Net.Clients.SpotApi
             => WeexExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
 
         /// <inheritdoc />
-        public IWeexRestClientSpotApiShared SharedClient => _sharedApi;
+        public IWeexRestClientSpotApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IWeexRestClientSpotSharedApi SharedApi => _sharedApi;
+        public IWeexRestClientSpotSharedApi SharedApi => _sharedApi.Value;
     }
 }

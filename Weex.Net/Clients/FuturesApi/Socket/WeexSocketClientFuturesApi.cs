@@ -33,7 +33,7 @@ namespace Weex.Net.Clients.FuturesApi
     internal partial class WeexSocketClientFuturesApi : SocketApiClient<WeexEnvironment, WeexAuthenticationProvider, WeexCredentials>, IWeexSocketClientFuturesApi
     {
         #region fields
-        private readonly WeexSocketClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<WeexSocketClientFuturesSharedApi> _sharedApi;
 
         private readonly WeexSocketClient _baseClient;
 
@@ -50,7 +50,7 @@ namespace Weex.Net.Clients.FuturesApi
         {
             _baseClient = baseClient;
 
-            _sharedApi = new WeexSocketClientFuturesSharedApi(this);
+            _sharedApi = new(() => new WeexSocketClientFuturesSharedApi(this));
             RateLimiter = WeexExchange.RateLimiter.WeexSocket;
 
             AddSystemSubscription(new WeexConnectedSubscription(_logger));
@@ -271,9 +271,9 @@ namespace Weex.Net.Clients.FuturesApi
         }
 
         /// <inheritdoc />
-        public IWeexSocketClientFuturesApiShared SharedClient => _sharedApi;
+        public IWeexSocketClientFuturesApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IWeexSocketClientFuturesSharedApi SharedApi => _sharedApi;
+        public IWeexSocketClientFuturesSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)

@@ -22,7 +22,7 @@ namespace Weex.Net.Clients.FuturesApi
     internal partial class WeexRestClientFuturesApi : RestApiClient<WeexEnvironment, WeexAuthenticationProvider, WeexCredentials>, IWeexRestClientFuturesApi
     {
         #region fields 
-        private readonly WeexRestClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<WeexRestClientFuturesSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => WeexErrors.RestErrors;
 
@@ -50,7 +50,7 @@ namespace Weex.Net.Clients.FuturesApi
             ExchangeData = new WeexRestClientFuturesApiExchangeData(_logger, this);
             Trading = new WeexRestClientFuturesApiTrading(_logger, this);
 
-            _sharedApi = new WeexRestClientFuturesSharedApi(this);
+            _sharedApi = new(() => new WeexRestClientFuturesSharedApi(this));
 
             StandardRequestHeaders = new Dictionary<string, string>
             {
@@ -94,8 +94,8 @@ namespace Weex.Net.Clients.FuturesApi
             => WeexExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
 
         /// <inheritdoc />
-        public IWeexRestClientFuturesApiShared SharedClient => _sharedApi;
+        public IWeexRestClientFuturesApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IWeexRestClientFuturesSharedApi SharedApi => _sharedApi;
+        public IWeexRestClientFuturesSharedApi SharedApi => _sharedApi.Value;
     }
 }
