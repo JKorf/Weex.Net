@@ -41,7 +41,8 @@ namespace Weex.Net.Clients.FuturesApi
                 SubscribeTradeOptions,
                 SubscribeUserTradeOptions,
                 SubscribeFuturesOrderOptions,
-                SubscribePositionOptions
+                SubscribePositionOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

@@ -28,7 +28,7 @@ namespace Weex.Net.Clients.FuturesApi
 
             var result = await _api.ExchangeData.GetOrderBookAsync(
                 request.Symbol!.GetSymbol(FormatSymbol),
-                depth: request.Limit,
+                depth: request.Limit ?? 200,
                 ct: ct).ConfigureAwait(false);
             if (!result.Success)
                 return HttpResult.Fail<SharedOrderBook>(result);

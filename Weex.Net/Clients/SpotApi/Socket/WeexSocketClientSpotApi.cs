@@ -35,7 +35,7 @@ namespace Weex.Net.Clients.SpotApi
     internal partial class WeexSocketClientSpotApi : SocketApiClient<WeexEnvironment, WeexAuthenticationProvider, WeexCredentials>, IWeexSocketClientSpotApi
     {
         #region fields
-        private readonly WeexSocketClientSpotSharedApi _sharedApi;
+        private readonly Lazy<WeexSocketClientSpotSharedApi> _sharedApi;
 
         private readonly WeexSocketClient _baseClient;
 
@@ -51,7 +51,7 @@ namespace Weex.Net.Clients.SpotApi
             base(loggerFactory, WeexExchange.Metadata.Id, options.Environment.SocketClientSpotAddress!, options, options.SpotOptions)
         {
             _baseClient = baseClient;
-            _sharedApi = new WeexSocketClientSpotSharedApi(this);
+            _sharedApi = new(() => new WeexSocketClientSpotSharedApi(this));
 
             RateLimiter = WeexExchange.RateLimiter.WeexSocket;
 
@@ -278,9 +278,9 @@ namespace Weex.Net.Clients.SpotApi
         }
 
         /// <inheritdoc />
-        public IWeexSocketClientSpotApiShared SharedClient => _sharedApi;
+        public IWeexSocketClientSpotApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IWeexSocketClientSpotSharedApi SharedApi => _sharedApi;
+        public IWeexSocketClientSpotSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
