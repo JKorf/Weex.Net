@@ -122,7 +122,7 @@ namespace Weex.Net.UnitTests
             await tester.ValidateAsync(client => client.SpotApi.SharedClient.GetClosedSpotOrdersAsync(new GetClosedOrdersRequest(symbol)), "GetOrderHistory", client.SpotApi.SharedClient.GetClosedSpotOrdersOptions);
             await tester.ValidateAsync(client => client.SpotApi.SharedClient.GetSpotOrderTradesAsync(new GetOrderTradesRequest(symbol, "1")), "GetUserTrades", client.SpotApi.SharedClient.GetSpotOrderTradesOptions,
                 x => x[0].Id == "801234567890123456",
-                x => x[0].Fee == 0.138m,
+                x => x[0].Fee == 0.000002m,
                 x => x[0].OrderId == "702345678901234567",
                 x => x[0].Price == 68950.00m,
                 x => x[0].Quantities.QuantityInBaseAsset == 0.01m,

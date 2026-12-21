@@ -44,6 +44,16 @@ namespace Weex.Net.Objects.Models
         [JsonPropertyName("commission")]
         public decimal Fee { get; set; }
         /// <summary>
+        /// ["<c>commissionAsset</c>"] Fee asset; null when unavailable.
+        /// </summary>
+        [JsonPropertyName("commissionAsset")]
+        public string? FeeAsset { get; set; }
+        /// <summary>
+        /// ["<c>isMaker</c>"] Whether the trade was maker liquidity; null when unknown.
+        /// </summary>
+        [JsonPropertyName("isMaker")]
+        public bool? IsMaker { get; set; }
+        /// <summary>
         /// ["<c>time</c>"] Timestamp
         /// </summary>
         [JsonPropertyName("time")]
